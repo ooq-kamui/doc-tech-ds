@@ -11,12 +11,12 @@ wip, write-re
 - `init.lua` dir : `~/dotfiles/nvim/`
 
 ```bash
-export NVIM_APPNAME=dotfiles/nvim
+export NVIM_APPNAME=~/dotfiles/nvim
 nvim
 ```
 
 ```fish
-set -gx NVIM_APPNAME dotfiles/nvim
+set -gx NVIM_APPNAME ~/dotfiles/nvim
 ```
 
 

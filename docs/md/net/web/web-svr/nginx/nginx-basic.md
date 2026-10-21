@@ -5,13 +5,24 @@
 ## launch
 
 ```
-sudo systemctl start nginx sudo systemctl enable nginx
+sudo systemctl start nginx
+```
+
+```
+sudo systemctl enable nginx
+```
+
+
+## launch re
+
+```
+sudo systemctl restart nginx
 ```
 
 
 ## sakura vps の場合
 
-パケットフィルター の web を解放する
+パケットフィルター に `web` を追加する
 
 
 ## conf file
@@ -21,12 +32,25 @@ sudo systemctl start nginx sudo systemctl enable nginx
 ```
 
 
+## nginx.conf の内容 check
+
+```
+sudo nginx -t
+```
+
+
 ## setting の反映
 
 ```
-sudo nginx -s reload
+sudo systemctl reload nginx
 ```
 
+
+## 自動起動 の設定
+
+```
+sudo systemctl enable nginx
+```
 
 
 ## ref
