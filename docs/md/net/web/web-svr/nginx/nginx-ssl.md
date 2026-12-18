@@ -10,7 +10,7 @@
 - csr
 - crt
 
-作成方法は ssl の ページを参照
+それぞれの 作成方法は ssl の ページを参照
 
 
 ## nginx の設定
@@ -47,13 +47,13 @@ server {
 nginx を再起動
 
 ```
-sudo nginx -s reload
+sudo systemctl restart nginx
 ```
 
 or
 
 ```
-sudo systemctl restart nginx
+sudo nginx -s reload
 ```
 
 
