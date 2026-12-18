@@ -2,6 +2,17 @@
 # doc-tech
 
 
+## kindle
+
+my file to kindle
+
+
+## zenn
+
+article up method
+- basic
+
+
 ## openssl
 
 csr, tidy
@@ -20,12 +31,6 @@ key-bind
 git setting
 
 view nvim ?
-
-
-## zenn
-
-article up method
-- basic
 
 
 ## git

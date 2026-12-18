@@ -103,6 +103,12 @@ _
 
 ## key, csr から crt を作成
 
+### sakura で作成する場合
+
+web の console から,
+csr を 送信して, crt を得る
+
+
 ### 自己証明書 で作成する場合
 
 上記を openssl で 作成する
@@ -114,17 +120,10 @@ sudo openssl x509 -days 3650 -req -signkey server.key -in server.csr -out server
 pass phrase を訊かれる場合は key の pass phrase を入力
 
 
-### sakura などで作成する場合
-
-console などから,
-csr を 送信して, crt を得る
-
-
 ## ref
 
 https://qiita.com/ll_kuma_ll/items/13c962a6a74874af39c6
 
 https://qiita.com/clown0082/items/551d7c081ff6b41b1717
-
 
 

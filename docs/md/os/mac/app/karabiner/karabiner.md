@@ -1,13 +1,16 @@
 
 # karabiner
 
+
+## key name
+
 ```
 jis us   key               desc
 ^   =    equal_sign
 ¥   なし international3    \ | の key
 @   [    open_bracket
 [   ]    close_bracket
-:   ‘    quote
+:   '    quote
 ]   \    backslash
 \   .    international1
 ;   ;    semicolon
@@ -18,17 +21,18 @@ jis us   key               desc
 ```
 
 memo
+
 ```
-_   ha  \ ( international1 ? )
+_   \    international1 ?
 ```
 
 
-setting curret
+## setting curret
+
 ```
                  = ~ |
                  - ^ \
 n  h  y u  8 9 0 - ^ \
 ```
-
 
 
